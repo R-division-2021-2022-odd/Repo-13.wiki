@@ -21,3 +21,6 @@ Photos:-
 1. https://www.instructables.com/Maze-Game-Using-Arduino/
 
 2. https://www.youtube.com/watch?v=dSR0nGtExZI
+
+Circuit Diagram:- 
+![](https://content.instructables.com/ORIG/FIK/XGAT/JV0SNCH5/FIKXGATJV0SNCH5.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=04cae08da3bf348303f4fdb8d9275900)
