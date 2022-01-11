@@ -1,0 +1,23 @@
+# Gaming Bot
+## Pertinent information
+Maze game is a video game in which the entire playing field is a maze.
+Quick player action is required to  navigate the maze and breach out.
+
+| Sl.No| Components| Mechanism|
+|------|-----------|----------|
+|1|Ardiuno Uno |It is a microcontroller which can be programmed for the users need|
+|2|Servo motor| To move the gaming machine| 
+|3|Wires|
+|4|Joystick| To control the gaming machine|
+|5|Battery box| To give power supply|
+|6|Printed circuit board or electric bread board| To build he circuit|
+|7|Cardboard|
+
+Photos:-
+![](https://i.ytimg.com/vi/dSR0nGtExZI/hqdefault.jpg?sqp=-oaymwEbCKgBEF5IVfKriqkDDggBFQAAiEIYAXABwAEG\u0026rs=AOn4CLApxjvCLWuypfzj2rvqjZ-WgjhDyQ","width":168,"height":94},{"url":"https://i.ytimg.com/vi/dSR0nGtExZI/hqdefault.jpg?sqp=-oaymwEbCMQBEG5IVfKriqkDDggBFQAAiEIYAXABwAEG\u0026rs=AOn4CLDHLmAaFnftIt6_INNzcqq9X_jhnA","width":196,"height":110})
+
+
+  References link:-
+1. https://www.instructables.com/Maze-Game-Using-Arduino/
+
+2. https://www.youtube.com/watch?v=dSR0nGtExZI
