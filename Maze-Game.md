@@ -16,6 +16,7 @@ The goal of a maze is to get through it, which means going the wrong way, retrac
 |7|Cardboard|
 
 Photos:-
+
 ![](https://i.ytimg.com/vi/dSR0nGtExZI/hqdefault.jpg?sqp=-oaymwEbCKgBEF5IVfKriqkDDggBFQAAiEIYAXABwAEG\u0026rs=AOn4CLApxjvCLWuypfzj2rvqjZ-WgjhDyQ","width":168,"height":94},{"url":"https://i.ytimg.com/vi/dSR0nGtExZI/hqdefault.jpg?sqp=-oaymwEbCMQBEG5IVfKriqkDDggBFQAAiEIYAXABwAEG\u0026rs=AOn4CLDHLmAaFnftIt6_INNzcqq9X_jhnA","width":196,"height":110})
 
 
