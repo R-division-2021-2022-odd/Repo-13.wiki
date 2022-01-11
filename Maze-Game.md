@@ -3,6 +3,8 @@
 Maze game is a video game in which the entire playing field is a maze.
 Quick player action is required to  navigate the maze and breach out.
 
+The goal of a maze is to get through it, which means going the wrong way, retracing your steps, and choosing different paths.
+
 | Sl.No| Components| Mechanism|
 |------|-----------|----------|
 |1|Ardiuno Uno |It is a microcontroller which can be programmed for the users need|
