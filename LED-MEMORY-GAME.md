@@ -38,7 +38,11 @@
 
 ![](https://static.wixstatic.com/media/c901e7_dcc33a336f2b4636b66eaa0af5d99708~mv2_d_1752_1458_s_2.jpg/v1/fill/w_925,h_770,al_c,q_90/c901e7_dcc33a336f2b4636b66eaa0af5d99708~mv2_d_1752_1458_s_2.webp)
 
-**THE GAME PROGRAM/CODE**
+**THE GAME PROGRAM/CODE**  
+  
+ [CODE REFFERENCE] :- https://www.viralsciencecreativity.com/tutorials/categories/arduino  
+
+
 
 /*
  SparkFun Inventor's Kit
@@ -69,10 +73,10 @@
  with lots of help from the Arduino community.
  This code is completely free for any use.
  Visit http://www.arduino.cc to learn about the Arduino.
- */
+ * /
 
 /*************************************************
-* Public Constants
+*  Public Constants
 *************************************************/
 #define NOTE_B0 31
 #define NOTE_C1 33
