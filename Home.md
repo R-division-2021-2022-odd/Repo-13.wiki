@@ -1,5 +1,4 @@
-**# Arduino Snake Game 8*8 MATRIX LED Display**
-
+  ARDUINO SNAKE GAME 8*8 MATRIX LED DISPLAY
 ![](https://circuitdigest.com/sites/default/files/projectimage_mic/arduino-snake-game.jpg)
 
   COMPONENTS USED 
@@ -77,3 +76,5 @@ void read_button()
    while(!digitalRead(left));
    ... ....
    .... ....
+       REFERENCE 1:https://circuitdigest.com/microcontroller-projects/arduino-snake-game-using-8x8-led-matrix
+       REFERENCE 2:https://www.youtube.com/watch?v=MUBRMrookbk
