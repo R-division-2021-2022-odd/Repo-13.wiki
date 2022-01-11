@@ -10,7 +10,7 @@ Quick player action is required to  navigate the maze and breach out.
 |3|Wires|
 |4|Joystick| To control the gaming machine|
 |5|Battery box| To give power supply|
-|6|Printed circuit board or electric bread board| To build he circuit|
+|6|Printed circuit board or electric bread board| To build the circuit|
 |7|Cardboard|
 
 Photos:-
