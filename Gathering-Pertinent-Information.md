@@ -1,4 +1,4 @@
-# Maze Game
+# 1. Maze Game
 
 Maze game is a video game in which the entire playing field is a maze.
 Quick player action is required to  navigate the maze and breach out.
@@ -29,7 +29,7 @@ Circuit Diagram:-
 ![](https://content.instructables.com/ORIG/FIK/XGAT/JV0SNCH5/FIKXGATJV0SNCH5.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=04cae08da3bf348303f4fdb8d9275900)
 
 
-# **Arduino LED Memory Game**
+# 2. **Arduino LED Memory Game**
  
 ### **INTRODUCTION:-**
                    
@@ -87,7 +87,7 @@ Photos:-
 Circuit Diagram:- 
 ![](https://content.instructables.com/ORIG/FIK/XGAT/JV0SNCH5/FIKXGATJV0SNCH5.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=04cae08da3bf348303f4fdb8d9275900)
 
-# Tetris Video Gaming
+# 3. Tetris Video Gaming
 ![](https://image.ibb.co/kodeXv/Retro_Classic_Childhood_Tetris_Handheld_Game_Players_LCD_Electronic_Games_51.jpg)
 Tetris video gaming is a puzzle video game tetris is a video gaming on a paper atleast it seems unlikely that something so basic should have done well beyond the year 1975,it is been a consistely poppular video game for decades ,The reason it is so poppular as it became . yet the reason it is so popular
 is that it meets the key criteria for fun in a game .
