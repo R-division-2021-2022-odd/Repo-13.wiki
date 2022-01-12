@@ -1,5 +1,6 @@
 # Gaming Bot
 ## Pertinent information
+### Maze Game
 Maze game is a video game in which the entire playing field is a maze.
 Quick player action is required to  navigate the maze and breach out.
 
