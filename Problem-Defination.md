@@ -1,6 +1,6 @@
 Need statement  
 
-In a Mall in Hubli, There is a need of gaming machine.
+In a Mall in Hubli, there is a need of gaming machine.
 
  ## Questions and Anwsers
 
@@ -24,7 +24,7 @@ In a Mall in Hubli, There is a need of gaming machine.
  |child safety| space of 2*2*4 feet|display score|
  |runs on both electricity and power backup||to start the game it need tokens|
  |long elasting and durable|||
- |want joystick|||
+ ||want joystick||
   
 PROBLEM DEFINATION:
-Design a portable gaming machine which is long elastic and durable.It should run on both electricity and power backup and should be kid safe.Budget should not go beyond 6000 sand space available for machine is 2*2*4 feet of size.To start the game machine needs token.Machine should play different sound while starting the game and when game is over. machine should also display game score.
+Design a portable gaming machine which is long elastic and durable.It should run on both electricity and power backup and should be kid safe.Budget should not go beyond 6000 sand space available for machine is 2x2x4 feet of size.To start the game machine needs token.Machine should play different sound while starting the game and when game is over. machine should also display game score.
