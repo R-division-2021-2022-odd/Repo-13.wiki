@@ -74,18 +74,6 @@ _THIS IS AN MEMORY BASED GAME WHEN A BUTTON LIGHTS UP, PRESS THE BUTTON REPEATIN
   
  [CODE REFFERENCE] :- https://www.viralsciencecreativity.com/tutorials/categories/arduino  
 
-Photos:-
-
-![](https://i.ytimg.com/vi/dSR0nGtExZI/hqdefault.jpg?sqp=-oaymwEbCKgBEF5IVfKriqkDDggBFQAAiEIYAXABwAEG\u0026rs=AOn4CLApxjvCLWuypfzj2rvqjZ-WgjhDyQ","width":168,"height":94},{"url":"https://i.ytimg.com/vi/dSR0nGtExZI/hqdefault.jpg?sqp=-oaymwEbCMQBEG5IVfKriqkDDggBFQAAiEIYAXABwAEG\u0026rs=AOn4CLDHLmAaFnftIt6_INNzcqq9X_jhnA","width":196,"height":110})
-
-
-  References link:-
-1. https://www.instructables.com/Maze-Game-Using-Arduino/
-
-2. https://www.youtube.com/watch?v=dSR0nGtExZI
-
-Circuit Diagram:- 
-![](https://content.instructables.com/ORIG/FIK/XGAT/JV0SNCH5/FIKXGATJV0SNCH5.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=04cae08da3bf348303f4fdb8d9275900)
 
 # 3. Tetris Video Gaming
 ![](https://image.ibb.co/kodeXv/Retro_Classic_Childhood_Tetris_Handheld_Game_Players_LCD_Electronic_Games_51.jpg)
