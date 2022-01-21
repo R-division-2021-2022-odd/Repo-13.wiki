@@ -1,4 +1,6 @@
- 2.1 Establishing FunctionS
+ # LED Matrix display Arduino snake xenia game
+
+2.1 Establishing FunctionS
 
  List of all identified functions
 |SI.no|Functions|
@@ -23,7 +25,9 @@
 2.3  we come with concept selection of  
 1.8*8 led matrix display 
 2.proximity sensor
-3.speaker as piezzo 
+3.speaker as piezzo  
+ 
+2.4 Concept Generation
  
 ![](https://circuitdigest.com/sites/default/files/circuitdiagram_mic/snake-game-using-arduino-circuit-Diagram.png)
 
