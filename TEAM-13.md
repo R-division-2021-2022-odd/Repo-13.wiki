@@ -1,2 +1,0 @@
-# WELCOME TO TEAM 13
-
